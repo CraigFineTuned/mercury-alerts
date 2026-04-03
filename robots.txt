@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://craigfinetuned.github.io/mercury-alerts/sitemap.xml
